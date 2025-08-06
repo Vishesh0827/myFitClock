@@ -39,7 +39,7 @@ const handleSubmit=()=>{
    // })
     return (
         <>
-        <div className="bg-slate-900 fixed inset-0 backdrop-blur-md bg-opacity-30 flex items-center">
+        <div className="bg-slate-900 fixed inset-0 z-50 backdrop-blur-md flex items-center justify-center bg-black bg-opacity-50">
          <div className=" bg-violet-700 bg-opacity-50 backdrop-blur-sm w-[30%] mx-auto rounded-xl flex flex-col p-5">
 
            <button className="text-white p-2 place-self-end" onClick={onclose}><X size={15} width={15}/></button>
@@ -64,5 +64,6 @@ const handleSubmit=()=>{
         </>
      );
 }
+
 
 export default Modal;
